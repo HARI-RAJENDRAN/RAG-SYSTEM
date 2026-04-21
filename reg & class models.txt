@@ -1,0 +1,35 @@
+Regression Algorithms (when output is a number)
+
+Algorithm				Simple Idea
+
+Linear Regression		Draws a straight line that best fits the data.
+Multiple Linear Regression	Same as above, but with multiple input features.
+Polynomial Regression		Fits a curved line instead of a straight line.
+Ridge Regression		Linear regression with control to reduce overfitting.
+Lasso Regression		Similar to Ridge, also helps remove less useful features.
+Elastic Net Regression		Combination of Ridge + Lasso.
+Decision Tree Regressor		Splits data based on conditions to predict value.
+Random Forest Regressor		Many decision trees working together.
+Gradient Boosting Regressor	Builds strong models by improving weak ones step-by-step.
+XGBoost Regressor		Faster and optimized boosting model used in competitions.
+Support Vector Regression(SVR)	Tries to fit the best possible boundary to estimate values.
+KNN Regressor			Predicts value based on nearest data points (neighbors).
+
+
+Classification Algorithms (when output is a label/category)
+
+
+Algorithm				Simple Idea
+
+Logistic Regression			Despite name, used for classification (Yes/No).
+K-Nearest Neighbors (KNN)		Finds the closest data points and chooses the most common class.
+Decision Tree Classifier		Asks questions step-by-step to decide class.
+Random Forest Classifier		Many trees vote for the final class.
+Naive Bayes				Based on probability; used often for text filtering (e.g., spam).
+Support Vector Machine (SVM)		Finds the best boundary to separate classes.
+Gradient Boosting Classifier		Improves accuracy by combining weak learners.
+XGBoost Classifier			Highly efficient boosting model; very popular in competitions.
+AdaBoost Classifier			Boosts weak models one after another.
+Neural Networks				Uses layers of neurons; works for complex tasks like image and speech.
+CNN (Convolutional Neural Network)	Used for images.
+RNN / LSTM				Used for sequences like text and speech.
